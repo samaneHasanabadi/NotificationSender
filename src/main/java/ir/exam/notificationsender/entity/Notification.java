@@ -1,12 +1,7 @@
 package ir.exam.notificationsender.entity;
 
-import lombok.Getter;
-import lombok.Setter;
+import lombok.NonNull;
 
-@Getter
-@Setter
-public class Notification {
+public record Notification(@NonNull String message, @NonNull String receiver, @NonNull Priority priority) {
 
-    private String message;
-    private String receiver;
 }

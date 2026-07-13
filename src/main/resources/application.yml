@@ -4,3 +4,7 @@ spring:
 app:
   disableSenders:
     -SMS
+apps:
+  priorityChannelMap:
+    HIGH: -EMAIL
+      -SMS
